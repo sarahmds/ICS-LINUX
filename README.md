@@ -178,18 +178,6 @@ htdocs/
 ├── index.php
 ├── db.php
 └── store.css
-```
-
-Para publicar:
-
-1. Faça upload do conteúdo de `SUBIR_INFINITY/` para o `htdocs/` da hospedagem;
-2. Importe o banco de dados pelo phpMyAdmin;
-3. Ajuste `config/database.local.php` com os dados fornecidos pela hospedagem;
-4. Acesse o frontend pela URL principal;
-5. Acesse o painel administrativo por `/admin/`.
-
-O link do painel no frontend já direciona para `/admin/`, mantendo frontend e backend no mesmo domínio hospedado.
-
 ---
 
 ## Executando localmente
@@ -221,6 +209,7 @@ Configure um VirtualHost ou copie os diretórios necessários para o servidor Ap
 | [`site-backend/`](site-backend/) | Arquivos da aplicação administrativa. |
 | [`SUBIR_INFINITY/`](SUBIR_INFINITY/) | Pacote preparado para upload no `htdocs/`. |
 | [`apresentacoes/`](apresentacoes/) | Materiais e imagens da apresentação. |
+| [`apresentacao.md`](apresentacao.md) |imagens e descrições. |
 
 ---
 
