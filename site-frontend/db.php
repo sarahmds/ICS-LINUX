@@ -4,7 +4,7 @@ $databaseConfig = [
     'host' => '127.0.0.1',
     'database' => 'loja_db',
     'username' => 'loja_app',
-    'password' => '',
+    'password' => 'ifrn',
 ];
 
 $localConfigPath = __DIR__ . '/config/database.local.php';
